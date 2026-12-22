@@ -1,3 +1,6 @@
+<script setup>
+import PlaceCard from './components/PlaceCard.vue'
+</script>
 
 <template>
   <main>
@@ -126,6 +129,7 @@
       <p>จังหวัดน่าน ประเทศไทย</p>
       <small>© 2026 NAN TRAVEL EXPERIENCE</small>
     </footer>
+    <PlaceCard />
   </main>
 </template>
 
